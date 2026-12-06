@@ -7,14 +7,14 @@
 
 ---
 
-> I work across the hardware–software boundary: designing and verifying digital RTL blocks, synthesizing FPGA and custom IC flows, programming low-power BLE/Azure IoT nodes, and building **lightweight, resource-efficient software** engineered to run smoothly even on lower-performance systems.
+> I work across the hardware–software boundary: designing and verifying digital RTL blocks, synthesizing FPGA and custom IC flows, programming low-power BLE/Azure IoT nodes, and building **lightweight, resource-efficient software** engineered to run smoothly on low memory devices too.
 
 ---
 
 ## Core Competencies
 
 - **VLSI & Digital Hardware:** Verilog, RTL Design, ASIC Verification, FPGA Synthesis, Digital Logic Design, Cadence Virtuoso, Vivado, Xschem, Yosys
-- **Embedded & IoT:** Embedded C, BLE/IoT, Azure IoT
+- **Embedded & IoT:** Embedded C, Azure IoT
 - **Software, APIs & Mobile:** Python, C++, SQL, Flask, FastAPI, Android (Java/Kotlin), Git/GitHub
 - **Machine Learning & Analytics:** Scikit-learn, SHAP, SMOTE, Pandas, Power BI
 
