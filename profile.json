@@ -1,0 +1,74 @@
+{
+  "username": "nigam-30",
+  "name": "Nigam Mehta",
+  "accent": "#7d9ec0",
+  "roles": ["VLSI & RTL Design", "Embedded & IoT", "Systems Software"],
+  "chips": ["@nigam-30", "B.Tech VLSI Design"],
+  "headlines": [
+    "Engineering across the hardware-software boundary.",
+    "Verilog RTL, ASIC flows, and lightweight systems.",
+    "Exploring how data and embedded AI shape silicon."
+  ],
+  "about": "B.Tech VLSI Design student working across the hardware-software boundary — designing digital RTL blocks, FPGA/ASIC flows, low-power BLE/Azure IoT nodes, and lightweight, resource-efficient software.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "nigammehta.workers.dev",
+      "url": "https://nigam-portfolio.nigammehta.workers.dev/"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/nigam-mehta-83830528b",
+      "url": "https://www.linkedin.com/in/nigam-mehta-83830528b/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@nigam-30",
+      "url": "https://github.com/nigam-30"
+    }
+  ],
+  "work_subtitle": "featured projects",
+  "projects": [
+    {
+      "repo": "pipelined_processor",
+      "description": "8-bit 3-stage pipelined RISC CPU in Verilog taken to GDSII in OpenLane.",
+      "language": "Verilog",
+      "language_color": "#b2b7f8"
+    },
+    {
+      "repo": "Digital-Data-Monitoring-Unit",
+      "description": "Synthesizable FSM-based digital event monitor integrated with AMBA APB4.",
+      "language": "Verilog",
+      "language_color": "#b2b7f8"
+    },
+    {
+      "repo": "Disk-Leaf",
+      "description": "Local-first offline LaTeX writer and compiler built with Tauri v2, Rust, and React.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "fileflow",
+      "description": "Automated offline file organizer and duplicate cleaner for Windows.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "py",
+    "cpp",
+    "ts",
+    "react",
+    "nextjs",
+    "rust",
+    "kotlin",
+    "fastapi",
+    "flask",
+    "azure",
+    "git",
+    "github"
+  ]
+}

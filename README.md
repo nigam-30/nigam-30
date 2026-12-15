@@ -1,39 +1,36 @@
-# Nigam Mehta
-**Undergraduate — Electronics Engineering (VLSI Design & Technology)**
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Nigam Mehta. VLSI &amp; RTL Design / Embedded &amp; IoT / Systems Software.">
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nigam--portfolio-0A0A0A?style=flat-square&logo=cloudflare&logoColor=F38020)](https://nigam-portfolio.nigammehta.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nigam%20Mehta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nigam-mehta-83830528b/)
-[![GitHub](https://img.shields.io/badge/GitHub-@nigam--30-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nigam-30)
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Engineering across the hardware-software boundary. Verilog RTL, ASIC flows, and lightweight systems. Exploring how data and embedded AI shape silicon. B.Tech VLSI Design student working across the hardware-software boundary — designing digital RTL blocks, FPGA/ASIC flows, low-power BLE/Azure IoT nodes, and lightweight, resource-efficient software.">
+</p>
 
----
+<p align="center">
+  <a href="https://nigam-portfolio.nigammehta.workers.dev/"><img src="assets/link-1.svg" width="32%" alt="Portfolio nigammehta.workers.dev"></a>
+  <a href="https://www.linkedin.com/in/nigam-mehta-83830528b/"><img src="assets/link-2.svg" width="32%" alt="LinkedIn in/nigam-mehta-83830528b"></a>
+  <a href="https://github.com/nigam-30"><img src="assets/link-3.svg" width="32%" alt="GitHub @nigam-30"></a>
+</p>
 
-> I work across the hardware–software boundary: designing and verifying digital RTL blocks, synthesizing FPGA and custom IC flows, programming low-power BLE/Azure IoT nodes, and building **lightweight, resource-efficient software** engineered to run smoothly on low memory devices too.
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/nigam-30/pipelined_processor"><img src="assets/project-1.svg" width="49%" alt="pipelined_processor: 8-bit 3-stage pipelined RISC CPU in Verilog taken to GDSII in OpenLane."></a>
+  <a href="https://github.com/nigam-30/Digital-Data-Monitoring-Unit"><img src="assets/project-2.svg" width="49%" alt="Digital-Data-Monitoring-Unit: Synthesizable FSM-based digital event monitor integrated with AMBA APB4."></a>
+  <a href="https://github.com/nigam-30/Disk-Leaf"><img src="assets/project-3.svg" width="49%" alt="Disk-Leaf: Local-first offline LaTeX writer and compiler built with Tauri v2, Rust, and React."></a>
+  <a href="https://github.com/nigam-30/fileflow"><img src="assets/project-4.svg" width="49%" alt="fileflow: Automated offline file organizer and duplicate cleaner for Windows."></a>
+</p>
 
-## Core Competencies
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, cpp, ts, react, nextjs, rust, kotlin, fastapi, flask, azure, git, github">
+</p>
 
-- **VLSI & Digital Hardware:** Verilog, RTL Design, ASIC Verification, FPGA Synthesis, Digital Logic Design, Cadence Virtuoso, Vivado, Xschem, Yosys
-- **Embedded & IoT:** Embedded C, Azure IoT
-- **Software, APIs & Mobile:** Python, C++, SQL, Flask, FastAPI, Android (Java/Kotlin), Git/GitHub
-- **Machine Learning & Analytics:** Scikit-learn, SHAP, SMOTE, Pandas, Power BI
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="nigam-30's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
----
-
-## Selected Projects
-
-| Project | Domain | Focus & Engineering Highlights |
-| :--- | :--- | :--- |
-| [**Design of Modular Digital Data Monitoring Unit**](https://github.com/nigam-30/Design-of-a-Modular-Digital-Data-Monitoring-Unit) | Hardware | Modular digital hardware architecture for structured data monitoring and acquisition |
-| [**Pipelined Processor**](https://github.com/nigam-30/pipelined_processor) | Hardware | Multi-stage pipelined CPU microarchitecture designed in RTL with hazard handling |
-| [**Nigam Portfolio**](https://nigam-portfolio.nigammehta.workers.dev/) | Software | Fast, lightweight personal portfolio engineered with minimal overhead for instant loading on any device |
-| [**Aero Memory**](https://github.com/nigam-30/aero-memory) | Software | Lightweight dual-platform memory optimizer (Windows & rootless Android) built for low-overhead performance |
-| [**File Flow**](https://github.com/nigam-30/fileflow) | Software | Resource-efficient file management and workflow utility designed to run smoothly on low-spec systems |
-
----
-
-## Connect
-
-- **Portfolio:** [nigam-portfolio.nigammehta.workers.dev](https://nigam-portfolio.nigammehta.workers.dev/)
-- **LinkedIn:** [linkedin.com/in/nigam-mehta-83830528b](https://www.linkedin.com/in/nigam-mehta-83830528b/)
-- **GitHub:** [github.com/nigam-30](https://github.com/nigam-30)
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of nigam-30's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
